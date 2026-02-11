@@ -1,0 +1,30 @@
+# ===== Node =====
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ===== Environment variables =====
+.env
+.env.*
+!.env.example
+
+# ===== Firebase / Secrets =====
+serviceAccountKey.json
+*.serviceAccount.json
+*.firebase.json
+*.key.json
+
+# Hindari ignore semua json penting
+!package.json
+!package-lock.json
+
+# ===== Build output =====
+dist/
+build/
+
+# ===== Vercel =====
+.vercel
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
